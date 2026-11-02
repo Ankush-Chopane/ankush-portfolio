@@ -33,6 +33,14 @@ export default function Certifications() {
 
   const certs: CertificateItem[] = [
     {
+      title: "Oracle Cloud Infrastructure Certified AI Foundations Associate",
+      issuer: "Oracle University",
+      date: "Nov 2026",
+      category: "Artificial Intelligence",
+      credentialId: "103524369OCI26AICFA",
+      imageSrc: "/certificates/oracle-oci-ai-foundations.jpg",
+    },
+    {
       title: "Oracle AI Database Certified Foundations Associate",
       issuer: "Oracle University",
       date: "Aug 2026",
