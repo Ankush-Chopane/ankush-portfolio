@@ -93,8 +93,8 @@ export default function Certifications() {
       issuer: "Lovely Professional University",
       date: "Jul 2026",
       category: "Full-Stack & Web",
-      driveId: "1dmkv3KAjUbWTSoEyLpqcKwplXDaZE5GW",
-      fileUrl: "https://drive.google.com/file/d/1dmkv3KAjUbWTSoEyLpqcKwplXDaZE5GW/view?usp=sharing",
+      credentialId: "491764",
+      imageSrc: "/certificates/mern-stack-bootcamp.jpg",
     },
     {
       title: "Generative AI Certificate",

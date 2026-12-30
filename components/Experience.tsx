@@ -21,7 +21,7 @@ export default function Experience() {
       ],
       stack: ["React.js", "Node.js", "Express.js", "MongoDB", "JWT Auth", "REST APIs"],
       github: "https://github.com/Ankush-Chopane/Blood-Donation-Management-System",
-      certificate: "https://drive.google.com/file/d/1dmkv3KAjUbWTSoEyLpqcKwplXDaZE5GW/view?usp=sharing",
+      certificate: "/certificates/mern-stack-bootcamp.jpg",
     },
     {
       role: "Cyber Security Awareness Trainer",

@@ -21,7 +21,7 @@ const projects = [
     tech: ["React.js", "Node.js", "Express.js", "MongoDB", "JWT Auth"],
     github: "https://github.com/Ankush-Chopane/Blood-Donation-Management-System",
     liveDemo: "https://blood-donation-management-system-rho.vercel.app/",
-    certificate: "https://drive.google.com/file/d/1dmkv3KAjUbWTSoEyLpqcKwplXDaZE5GW/view?usp=sharing",
+    certificate: "/certificates/mern-stack-bootcamp.jpg",
     badge: "MERN Stack",
     featured: true,
   },
