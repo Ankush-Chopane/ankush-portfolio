@@ -379,54 +379,28 @@ export default function Certifications() {
               {/* Action buttons & Close */}
               <div className="flex items-center gap-2 shrink-0">
                 {selectedCert.imageSrc ? (
-                  <>
+                  <a
+                    href={selectedCert.imageSrc}
+                    download
+                    className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-amber-400 text-gray-950 hover:bg-amber-300 font-semibold text-xs transition-all shadow-sm shadow-amber-500/20"
+                    title="Download Certificate"
+                  >
+                    <FaDownload className="w-3 h-3" />
+                    <span className="hidden sm:inline">Download</span>
+                  </a>
+                ) : (
+                  selectedCert.driveId && (
                     <a
-                      href={selectedCert.imageSrc}
+                      href={`https://drive.google.com/uc?export=download&id=${selectedCert.driveId}`}
                       target="_blank"
                       rel="noopener noreferrer"
-                      className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-white/[0.06] hover:bg-white/[0.12] text-gray-200 border border-white/10 text-xs font-medium transition-all"
-                      title="Open full resolution certificate"
-                    >
-                      <FaExternalLinkAlt className="w-3 h-3 text-amber-400" />
-                      <span className="hidden sm:inline">Full Image</span>
-                    </a>
-                    <a
-                      href={selectedCert.imageSrc}
-                      download
                       className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-amber-400 text-gray-950 hover:bg-amber-300 font-semibold text-xs transition-all shadow-sm shadow-amber-500/20"
-                      title="Download Certificate"
+                      title="Download Certificate File"
                     >
                       <FaDownload className="w-3 h-3" />
                       <span className="hidden sm:inline">Download</span>
                     </a>
-                  </>
-                ) : (
-                  <>
-                    {selectedCert.fileUrl && (
-                      <a
-                        href={selectedCert.fileUrl}
-                        target="_blank"
-                        rel="noopener noreferrer"
-                        className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-white/[0.06] hover:bg-white/[0.12] text-gray-200 border border-white/10 text-xs font-medium transition-all"
-                        title="Open full certificate in Google Drive"
-                      >
-                        <FaExternalLinkAlt className="w-3 h-3 text-amber-400" />
-                        <span className="hidden sm:inline">Drive View</span>
-                      </a>
-                    )}
-                    {selectedCert.driveId && (
-                      <a
-                        href={`https://drive.google.com/uc?export=download&id=${selectedCert.driveId}`}
-                        target="_blank"
-                        rel="noopener noreferrer"
-                        className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-amber-400 text-gray-950 hover:bg-amber-300 font-semibold text-xs transition-all shadow-sm shadow-amber-500/20"
-                        title="Download Certificate File"
-                      >
-                        <FaDownload className="w-3 h-3" />
-                        <span className="hidden sm:inline">Download</span>
-                      </a>
-                    )}
-                  </>
+                  )
                 )}
                 <button
                   type="button"
