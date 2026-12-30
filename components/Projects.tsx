@@ -20,7 +20,7 @@ const projects = [
     ],
     tech: ["React.js", "Node.js", "Express.js", "MongoDB", "JWT Auth"],
     github: "https://github.com/Ankush-Chopane/Blood-Donation-Management-System",
-    liveDemo: null,
+    liveDemo: "https://blood-donation-management-system-rho.vercel.app/",
     certificate: "https://drive.google.com/file/d/1dmkv3KAjUbWTSoEyLpqcKwplXDaZE5GW/view?usp=sharing",
     badge: "MERN Stack",
     featured: true,
@@ -203,6 +203,17 @@ export default function Projects() {
                     <span>View Repository on GitHub</span>
                     <span className="arrow-slide">→</span>
                   </a>
+                  {featured.liveDemo && (
+                    <a
+                      href={featured.liveDemo}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="inline-flex items-center gap-1.5 px-4 py-2 rounded-lg bg-amber-400/15 hover:bg-amber-400 text-amber-300 hover:text-gray-950 border border-amber-500/40 hover:border-amber-400 font-semibold text-xs transition-all"
+                    >
+                      <span>Live Demo</span>
+                      <FaExternalLinkAlt className="text-[10px]" />
+                    </a>
+                  )}
                   {featured.certificate && (
                     <a
                       href={featured.certificate}
