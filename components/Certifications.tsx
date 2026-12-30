@@ -41,6 +41,14 @@ export default function Certifications() {
       imageSrc: "/certificates/oracle-oci-ai-foundations.jpg",
     },
     {
+      title: "Deep Learning – IIT Ropar",
+      issuer: "NPTEL (IIT Madras)",
+      date: "Oct 2026",
+      category: "Artificial Intelligence",
+      credentialId: "NPTEL26CS138MANUAL0000660",
+      imageSrc: "/certificates/nptel-deep-learning-iit-ropar.jpg",
+    },
+    {
       title: "Oracle AI Database Certified Foundations Associate",
       issuer: "Oracle University",
       date: "Aug 2026",

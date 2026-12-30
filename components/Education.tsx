@@ -11,7 +11,7 @@ export default function Education() {
     institution: "Lovely Professional University",
     location: "Phagwara, Punjab",
     degree: "Bachelor of Technology — Computer Science and Engineering",
-    score: "CGPA: 6.52",
+    score: "CGPA: 6.98",
     period: "2024 – 2028 (Present)",
     status: "Currently Pursuing",
     description:

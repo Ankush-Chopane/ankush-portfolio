@@ -6,7 +6,7 @@ import { useReveal } from "@/hooks/useReveal";
 /* ─── Data ─────────────────────────────────────────────────────── */
 const STATS = [
   { value: "100+", label: "LeetCode", sub: "Problems solved"    },
-  { value: "7.01", label: "B.Tech CGPA", sub: "Computer Science" },
+  { value: "6.98", label: "B.Tech CGPA", sub: "Computer Science" },
   { value: "1st",  label: "ONE INDIA 2025", sub: "University champion" },
   { value: "40+",  label: "Community", sub: "Trained in cyber safety" },
 ];
