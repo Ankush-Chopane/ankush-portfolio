@@ -5,6 +5,7 @@ import Image from "next/image";
 import {
   FaCode,
   FaMedal,
+  FaUsers,
   FaAward,
   FaCertificate,
   FaExternalLinkAlt,
@@ -61,6 +62,14 @@ export default function Achievements() {
       linkText: "View Profile",
     },
     {
+      title: "Hackathon Organizer — INFERNO, LPU",
+      description:
+        "Organised and managed a college-level hackathon under INFERNO at Lovely Professional University, coordinating participants, logistics, and event execution.",
+      tag: "Event Leadership",
+      icon: FaUsers,
+      highlight: "Jan 2026",
+    },
+    {
       title: "4th Position — ONE INDIA 2025",
       description:
         "Secured 4th position representing Maharashtra in 'Rang De Bharat Celebrating Patriotism Through Art and Culture' among competitive multi-state delegations at Lovely Professional University.",
@@ -105,8 +114,8 @@ export default function Achievements() {
           </p>
         </div>
 
-        {/* 2-Column Responsive Milestone Cards */}
-        <div className="grid gap-6 md:grid-cols-2 max-w-4xl">
+        {/* 3-Column Responsive Milestone Cards */}
+        <div className="grid gap-6 md:grid-cols-3">
           {achievements.map((item, idx) => {
             const Icon = item.icon;
             return (
